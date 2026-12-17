@@ -1,0 +1,16 @@
+# Runtime state, SQLite database, sockets, PIDs, and logs
+sidecar/issues.db
+sidecar/issues.db-wal
+sidecar/issues.db-shm
+sidecar/ipc.sock
+sidecar/*.log
+sidecar/*.pid
+sidecar/state.json
+__pycache__/
+*.pyc
+.pytest_cache/
+sidecar/diagrams/
+sidecar/config.json
+sidecar/runtime.json
+web/node_modules/
+.venv/

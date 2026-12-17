@@ -1,0 +1,20 @@
+{
+  "command": "node",
+  "args": [
+    "launch.mjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "Todo Issues",
+  "description": "Autonomous spec-driven issue tracker, post-PR suggestion ingestor, and two-stage /new -> /full-flow (or /swarm) workflow orchestrator.",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "Todo Issues",
+    "views": [
+      {
+        "title": "Todo Issues",
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE"
+      }
+    ]
+  }
+}

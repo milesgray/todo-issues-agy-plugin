@@ -1,0 +1,37 @@
+[
+  {
+    "id": "step-header",
+    "target": "#pluginHeader",
+    "title": "Mission Control & Project Scope Bar",
+    "description": "Displays the active project selector, two-stage (/new -> /full-flow) execution pipeline banner, live concurrency slot status, and view toggles.",
+    "feedback_prompt": "Are the project scope controls, pipeline stage indicators, and counters clear?"
+  },
+  {
+    "id": "step-auto-queue",
+    "target": "#autoQueueControl",
+    "title": "Sequential Auto-Queue Switch",
+    "description": "Toggles autonomous background pickup of the next highest-priority Ready issue (enforcing 1 active workflow per project).",
+    "feedback_prompt": "Would you like additional queue filters or scheduling options here?"
+  },
+  {
+    "id": "step-board",
+    "target": "#issueBoardSection",
+    "title": "Kanban & Tabular Issue Workspace",
+    "description": "Organizes issues across Backlog, Ready, In Progress (/new & /full-flow), Done, and Failed/Cancelled with one-click manual Start buttons.",
+    "feedback_prompt": "How does the Kanban card density and List view table layout feel?"
+  },
+  {
+    "id": "step-actions",
+    "target": "#actionDrawer",
+    "title": "One-Click Workflow & Live Steering Controls",
+    "description": "Lets you start /new -> /full-flow with per-issue model tier and stop-phase overrides, cancel or retry runs, and send live steering messages into active conversations.",
+    "feedback_prompt": "What additional steering actions or quick shortcuts would be helpful?"
+  },
+  {
+    "id": "step-telemetry",
+    "target": "#telemetryStream",
+    "title": "Live AgentAPI Transcript & Audit Timeline",
+    "description": "Streams real-time agent reasoning, tool calls, and stage transitions from the active conversation alongside the issue's audit log.",
+    "feedback_prompt": "Would you like additional transcript filters or stage metrics here?"
+  }
+]
