@@ -1,0 +1,13 @@
+{
+  "name": "todo-issues",
+  "displayName": "Todo Issues",
+  "version": "0.4.0",
+  "description": "Autonomous spec-driven issue tracker, post-PR suggestion ingestor with deduplication, and modular workflow dispatcher.",
+  "author": "Gravitron Developer",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show the open Todo Issues queue for this project",
+    "Create a new issue in Todo Issues for the current feature",
+    "Run post-PR analysis and ingest next tasks into Todo Issues"
+  ]
+}
